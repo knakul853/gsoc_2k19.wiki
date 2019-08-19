@@ -70,6 +70,6 @@ Apart from all these, there is a need to redo the connectivity viewer and displa
 **optimization** so we can have support for 1000* 1000 regions.<br>
 ** Solution:**<br>
 With the guidance of both of the mentors  Paula Popa, Lia Domide [[Codemart](https://www.codemart.ro/codemart/zwei/) Romania] I started drawing the different designing of the viewer and finally come up  with this 
-![solution](https://req.thevirtualbrain.org/secure/attachment/12731/Connectivity_sample.png)
+[Imgur](https://i.imgur.com/K28s5an.png)
 
 
