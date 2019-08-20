@@ -28,10 +28,14 @@ https://github.com/the-virtual-brain/tvb-framework/pull/45
 [Guide for the Older version of the connectivity](http://docs.thevirtualbrain.org/manuals/UserGuide/UserGuide-UI_Connectivity.html)
 
 # What's left to do
-* Splitting the matrix into parts so that we can use it for 1000*1000 regions.
-* Implementing the drag and drop for the whole connectivity drawing in the left and right side.
-* Adding zoom/panning features 
-* adding the half regions selector 
+* Splitting the matrix into parts so that we can use it for 1000*1000 regions.<br><br>
+* Implementing the drag and drop for the whole connectivity drawing in the left and right side.<br><br>
+* Adding zoom/panning features.<br><br>
+* adding the half regions selector.<br><br>
+# Acknowledgement
+I gratefully acknowledge the assistance of my mentors Lia and Paula for what they did in the project while facing a time and space difference. I have gained a lot as it is my first time working with professional developers, open-source community and an established software program. The experiences and challenges I have been given in the project are profound for my growth and future development. I will keep contributing to the TVB and the fantastic community behind this great project.<br>
+And I also thank for understanding the situation when due to Kashmir issue there was internet cut and I was unable to communicate and they show their concern.
+
 
 
 
